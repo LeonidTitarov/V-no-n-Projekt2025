@@ -1,0 +1,58 @@
+{
+  "StartNodeId": "start",
+  "Nodes": [
+    {
+      "Id": "start",
+      "NpcText": "Ahoj dobrodruh! Pot\u0159ebuji tvou pomoc. M\u016F\u017Ee\u0161 mi pomoci naj\u00EDt ztracen\u00FD me\u010D?",
+      "Answers": [
+        {
+          "Text": "Ano, r\u00E1d ti pomohu!",
+          "NextNodeId": "help_yes",
+          "EndsDialog": false
+        },
+        {
+          "Text": "Co za to dostanu?",
+          "NextNodeId": "reward_question",
+          "EndsDialog": false
+        },
+        {
+          "Text": "Ne, nem\u00E1m \u010Das.",
+          "NextNodeId": null,
+          "EndsDialog": true
+        }
+      ]
+    },
+    {
+      "Id": "help_yes",
+      "NpcText": "Skv\u011Bl\u00E9! Me\u010D jsem ztratil n\u011Bkde v lese na severu. Dej mi v\u011Bd\u011Bt, a\u017E ho najde\u0161!",
+      "Answers": [
+        {
+          "Text": "Jasn\u011B, jdu na to!",
+          "NextNodeId": null,
+          "EndsDialog": true
+        },
+        {
+          "Text": "Po\u010Dkat, co za to dostanu?",
+          "NextNodeId": "reward_question",
+          "EndsDialog": false
+        }
+      ]
+    },
+    {
+      "Id": "reward_question",
+      "NpcText": "D\u00E1m ti 100 zlat\u00FDch! Je to moc vz\u00E1cn\u00FD me\u010D, na kter\u00E9m mi velmi z\u00E1le\u017E\u00ED.",
+      "Answers": [
+        {
+          "Text": "Dob\u0159e, zkus\u00EDm ho naj\u00EDt.",
+          "NextNodeId": "help_yes",
+          "EndsDialog": false
+        },
+        {
+          "Text": "To je m\u00E1lo. Nashledanou.",
+          "NextNodeId": null,
+          "EndsDialog": true
+        }
+      ]
+    }
+  ]
+}
