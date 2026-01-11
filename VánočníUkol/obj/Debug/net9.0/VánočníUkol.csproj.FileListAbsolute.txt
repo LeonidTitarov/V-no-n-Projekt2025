@@ -1,0 +1,14 @@
+/Users/leonidtitarov/RiderProjects/VánočníUkol/VánočníUkol/bin/Debug/net9.0/VánočníUkol
+/Users/leonidtitarov/RiderProjects/VánočníUkol/VánočníUkol/bin/Debug/net9.0/VánočníUkol.deps.json
+/Users/leonidtitarov/RiderProjects/VánočníUkol/VánočníUkol/bin/Debug/net9.0/VánočníUkol.runtimeconfig.json
+/Users/leonidtitarov/RiderProjects/VánočníUkol/VánočníUkol/bin/Debug/net9.0/VánočníUkol.dll
+/Users/leonidtitarov/RiderProjects/VánočníUkol/VánočníUkol/bin/Debug/net9.0/VánočníUkol.pdb
+/Users/leonidtitarov/RiderProjects/VánočníUkol/VánočníUkol/obj/Debug/net9.0/VánočníUkol.GeneratedMSBuildEditorConfig.editorconfig
+/Users/leonidtitarov/RiderProjects/VánočníUkol/VánočníUkol/obj/Debug/net9.0/VánočníUkol.AssemblyInfoInputs.cache
+/Users/leonidtitarov/RiderProjects/VánočníUkol/VánočníUkol/obj/Debug/net9.0/VánočníUkol.AssemblyInfo.cs
+/Users/leonidtitarov/RiderProjects/VánočníUkol/VánočníUkol/obj/Debug/net9.0/VánočníUkol.csproj.CoreCompileInputs.cache
+/Users/leonidtitarov/RiderProjects/VánočníUkol/VánočníUkol/obj/Debug/net9.0/VánočníUkol.dll
+/Users/leonidtitarov/RiderProjects/VánočníUkol/VánočníUkol/obj/Debug/net9.0/refint/VánočníUkol.dll
+/Users/leonidtitarov/RiderProjects/VánočníUkol/VánočníUkol/obj/Debug/net9.0/VánočníUkol.pdb
+/Users/leonidtitarov/RiderProjects/VánočníUkol/VánočníUkol/obj/Debug/net9.0/VánočníUkol.genruntimeconfig.cache
+/Users/leonidtitarov/RiderProjects/VánočníUkol/VánočníUkol/obj/Debug/net9.0/ref/VánočníUkol.dll
